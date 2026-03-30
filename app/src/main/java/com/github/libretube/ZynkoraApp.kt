@@ -12,7 +12,7 @@ import com.github.libretube.helpers.ProxyHelper
 import com.github.libretube.helpers.ShortcutHelper
 import com.github.libretube.util.ExceptionHandler
 
-class LibreTubeApp : Application() {
+class ZynkoraApp : Application() {
     override fun onCreate() {
         super.onCreate()
         instance = this
@@ -106,7 +106,7 @@ class LibreTubeApp : Application() {
     }
 
     companion object {
-        lateinit var instance: LibreTubeApp
+        lateinit var instance: ZynkoraApp
 
         const val DOWNLOAD_CHANNEL_NAME = "download_service"
         const val PLAYLIST_DOWNLOAD_ENQUEUE_CHANNEL_NAME = "playlist_download_enqueue"

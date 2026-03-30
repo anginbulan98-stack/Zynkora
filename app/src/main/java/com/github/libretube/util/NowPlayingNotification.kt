@@ -9,7 +9,7 @@ import androidx.media3.session.CommandButton
 import androidx.media3.session.DefaultMediaNotificationProvider
 import androidx.media3.session.MediaNotification
 import androidx.media3.session.MediaSession
-import com.github.libretube.LibreTubeApp.Companion.PLAYER_CHANNEL_NAME
+import com.github.libretube.ZynkoraApp.Companion.PLAYER_CHANNEL_NAME
 import com.github.libretube.R
 import com.github.libretube.enums.NotificationId
 import com.github.libretube.enums.PlayerEvent

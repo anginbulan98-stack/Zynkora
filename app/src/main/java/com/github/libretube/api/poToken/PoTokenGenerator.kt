@@ -5,7 +5,7 @@ import android.os.Looper
 import android.util.Log
 import android.webkit.CookieManager
 import com.github.libretube.BuildConfig
-import com.github.libretube.LibreTubeApp
+import com.github.libretube.ZynkoraApp
 import kotlinx.coroutines.runBlocking
 import org.schabi.newpipe.extractor.NewPipe
 import org.schabi.newpipe.extractor.services.youtube.InnertubeClientRequestInfo
@@ -61,7 +61,7 @@ class PoTokenGenerator : PoTokenProvider {
 
                         // create a new webPoTokenGenerator
                         webPoTokenGenerator = PoTokenWebView
-                            .newPoTokenGenerator(LibreTubeApp.instance)
+                            .newPoTokenGenerator(ZynkoraApp.instance)
                     }
                 }
 

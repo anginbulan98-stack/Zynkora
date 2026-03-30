@@ -5,7 +5,7 @@ import android.content.SharedPreferences
 import android.util.Log
 import androidx.core.content.edit
 import androidx.preference.PreferenceManager
-import com.github.libretube.LibreTubeApp
+import com.github.libretube.ZynkoraApp
 import com.github.libretube.R
 import com.github.libretube.api.TrendingCategory
 import com.github.libretube.constants.PreferenceKeys
@@ -45,7 +45,7 @@ object PreferenceHelper {
      */
     private val MIGRATIONS = arrayOf(
         PreferenceMigration(0, 1) {
-            LibreTubeApp.instance.resources
+            ZynkoraApp.instance.resources
                 .getStringArray(R.array.sponsorBlockSegments)
                 .forEach { category ->
                     val key = "${category}_category"

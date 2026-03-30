@@ -15,7 +15,7 @@ import androidx.core.app.PendingIntentCompat
 import androidx.core.content.ContextCompat
 import androidx.work.CoroutineWorker
 import androidx.work.WorkerParameters
-import com.github.libretube.LibreTubeApp.Companion.PUSH_CHANNEL_NAME
+import com.github.libretube.ZynkoraApp.Companion.PUSH_CHANNEL_NAME
 import com.github.libretube.R
 import com.github.libretube.api.SubscriptionHelper
 import com.github.libretube.api.obj.StreamItem

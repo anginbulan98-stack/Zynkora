@@ -217,7 +217,7 @@
     <color name="green_md_theme_dark_inverseSurface">#E3E3DB</color>
     <color name="green_md_theme_dark_inversePrimary">#3E6A00</color>
 
-    <color name="purple_md_theme_light_primary">#9B3489</color>
+    <color name="purple_md_theme_light_primary">#BB86FC</color>
     <color name="purple_md_theme_light_onPrimary">#FFFFFF</color>
     <color name="purple_md_theme_light_primaryContainer">#FFD7F0</color>
     <color name="purple_md_theme_light_onPrimaryContainer">#3A0032</color>
@@ -243,7 +243,7 @@
     <color name="purple_md_theme_light_inverseOnSurface">#F8EEF1</color>
     <color name="purple_md_theme_light_inverseSurface">#342F32</color>
     <color name="purple_md_theme_light_inversePrimary">#FFACE7</color>
-    <color name="purple_md_theme_dark_primary">#FFACE7</color>
+    <color name="purple_md_theme_dark_primary">#BB86FC</color>
     <color name="purple_md_theme_dark_onPrimary">#5E0052</color>
     <color name="purple_md_theme_dark_primaryContainer">#7E186F</color>
     <color name="purple_md_theme_dark_onPrimaryContainer">#FFD7F0</color>

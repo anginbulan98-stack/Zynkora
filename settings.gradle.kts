@@ -22,7 +22,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "LibreTube"
+rootProject.name = "Zynkora"
 
 include(":app")
 include(":baselineprofile")

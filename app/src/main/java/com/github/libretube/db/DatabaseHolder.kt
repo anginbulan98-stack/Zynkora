@@ -3,10 +3,10 @@ package com.github.libretube.db
 import androidx.room.Room
 import androidx.room.migration.Migration
 import androidx.sqlite.db.SupportSQLiteDatabase
-import com.github.libretube.LibreTubeApp
+import com.github.libretube.ZynkoraApp
 
 object DatabaseHolder {
-    private const val DATABASE_NAME = "LibreTubeDatabase"
+    private const val DATABASE_NAME = "ZynkoraDatabase"
 
     private val MIGRATION_11_12 = object : Migration(11, 12) {
         override fun migrate(db: SupportSQLiteDatabase) {
@@ -84,7 +84,7 @@ object DatabaseHolder {
     }
 
     val Database by lazy {
-        Room.databaseBuilder(LibreTubeApp.instance, AppDatabase::class.java, DATABASE_NAME)
+        Room.databaseBuilder(ZynkoraApp.instance, AppDatabase::class.java, DATABASE_NAME)
             .addMigrations(
                 MIGRATION_11_12,
                 MIGRATION_12_13,

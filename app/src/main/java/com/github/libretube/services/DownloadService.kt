@@ -22,7 +22,7 @@ import androidx.core.util.set
 import androidx.core.util.valueIterator
 import androidx.lifecycle.LifecycleService
 import androidx.lifecycle.lifecycleScope
-import com.github.libretube.LibreTubeApp.Companion.DOWNLOAD_CHANNEL_NAME
+import com.github.libretube.ZynkoraApp.Companion.DOWNLOAD_CHANNEL_NAME
 import com.github.libretube.R
 import com.github.libretube.api.MediaServiceRepository
 import com.github.libretube.api.obj.Streams

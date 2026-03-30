@@ -33,7 +33,7 @@ import androidx.media3.exoplayer.text.TextOutput
 import androidx.media3.exoplayer.text.TextRenderer
 import androidx.media3.exoplayer.trackselection.DefaultTrackSelector
 import androidx.media3.ui.CaptionStyleCompat
-import com.github.libretube.LibreTubeApp
+import com.github.libretube.ZynkoraApp
 import com.github.libretube.R
 import com.github.libretube.api.obj.ChapterSegment
 import com.github.libretube.api.obj.Segment
@@ -536,7 +536,7 @@ object PlayerHelper {
     fun getSponsorBlockCategories(): MutableMap<String, SbSkipOptions> {
         val categories: MutableMap<String, SbSkipOptions> = mutableMapOf()
 
-        for (category in LibreTubeApp.instance.resources.getStringArray(
+        for (category in ZynkoraApp.instance.resources.getStringArray(
             R.array.sponsorBlockSegments
         )) {
             val defaultCategoryValue = sbDefaultValues.getOrDefault(category, SbSkipOptions.OFF)
